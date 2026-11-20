@@ -44,7 +44,7 @@
     "date-fns": "^4.1.0",
     "ethers": "^6.15.0",
     "helmet": "^8.2.0",
-    "mongoose": "^8.16.2",
+    "mongoose": "^8.24.10",
     "multer": "^2.5.0",
     "passport": "^0.7.0",
     "passport-jwt": "^4.0.1",
