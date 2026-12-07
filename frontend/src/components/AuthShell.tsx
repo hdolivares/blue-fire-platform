@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { LogoMark } from "./brand/assets";
+import { LogoLockup } from "./brand/assets";
 
 interface AuthShellProps {
   /** Short mono kicker suffix, e.g. "ACCESS", "CREATE ACCOUNT". */
@@ -26,14 +26,8 @@ export function AuthShell({ kicker = "ACCESS", children }: AuthShellProps) {
       />
 
       <div className="relative z-10 flex min-h-screen w-full flex-col items-center justify-center gap-8 px-4 py-16">
-        <Link href="/" className="flex flex-col items-center gap-4" aria-label="BlueFire — home">
-          <LogoMark gid="bfAuthMark" className="h-11 w-11" />
-          <span
-            className="font-display text-lg uppercase tracking-[0.2em] text-text-primary"
-            style={{ fontStretch: "116%", fontWeight: 740 }}
-          >
-            BlueFire
-          </span>
+        <Link href="/" className="flex flex-col items-center" aria-label="BlueFire — home">
+          <LogoLockup gid="bfAuthMark" layout="stacked" className="h-20 w-auto text-text-primary" aria-hidden="true" />
         </Link>
 
         <p className="kicker">

@@ -63,10 +63,19 @@
   --header-bg:        rgba(244, 249, 255, 0.92);
   --header-bg-top:    rgba(244, 249, 255, 0.60);
   --header-border:    rgba(11, 27, 54, 0.10);
+
+  /* Logo flame (brand manual: "color-on-light" ramp — no pale cyan on paper).
+     .logo-on-dark / .logo-on-light pin a ramp for fixed-colour tiles. */
+  --logo-flame-top:   #19a8e6;
+  --logo-flame-mid:   #1467d2;
+  --logo-flame-base:  #0b3f9e;
 }
 
 .dark {
   /* ---- BlueFire cinematic flagship (navy void / cyan / ember) ---- */
+  --logo-flame-top:   #56d9ff;
+  --logo-flame-mid:   #19a8e6;
+  --logo-flame-base:  #1467d2;
   --background:        #04070e;
   --surface:           #0a1424;
   --surface-elevated:  #0e1c33;
@@ -112,6 +121,10 @@
   --header-bg-top:    rgba(4, 8, 16, 0.50);
   --header-border:    rgba(140, 190, 255, 0.13);
 }
+
+/* Pin the logo flame ramp on a fixed-colour ground, whatever the theme. */
+.logo-on-dark  { --logo-flame-top: #56d9ff; --logo-flame-mid: #19a8e6; --logo-flame-base: #1467d2; }
+.logo-on-light { --logo-flame-top: #19a8e6; --logo-flame-mid: #1467d2; --logo-flame-base: #0b3f9e; }
 
 /* ============================================================
    TOKEN BINDING LAYER — generates theme-aware Tailwind utilities

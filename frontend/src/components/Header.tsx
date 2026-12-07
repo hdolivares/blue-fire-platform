@@ -5,7 +5,7 @@ import Link from "next/link";
 import { UserMenu } from "./UserMenu";
 import { WalletControls } from "./WalletControls";
 import { ThemeToggle } from "./ThemeToggle";
-import { LogoMark } from "./brand/assets";
+import { LogoLockup } from "./brand/assets";
 import { useScrolled } from "@/hooks/useScrolled";
 
 export const Header = () => {
@@ -25,13 +25,7 @@ export const Header = () => {
             className="flex items-center gap-2.5"
             aria-label="BlueFire — dashboard"
           >
-            <LogoMark gid="bfHeaderMark" className="h-7 w-7" />
-            <span
-              className="font-display text-[0.95rem] uppercase tracking-[0.14em] text-text-primary"
-              style={{ fontStretch: "120%", fontWeight: 760 }}
-            >
-              BlueFire
-            </span>
+            <LogoLockup gid="bfHeaderMark" className="h-7 w-auto text-text-primary" aria-hidden="true" />
           </Link>
           <WalletControls />
         </div>

@@ -20,6 +20,11 @@
   --bf-ember: #ff7847;
   --bf-amber: #ffb35c;
 
+  /* logo flame: the landing is always dark, whatever the app theme */
+  --logo-flame-top: #56d9ff;
+  --logo-flame-mid: #19a8e6;
+  --logo-flame-base: #1467d2;
+
   /* type */
   --bf-font-display: var(--font-archivo), "Arial Narrow", Impact, sans-serif;
   --bf-font-serif: var(--font-instrument), Georgia, "Times New Roman", serif;
@@ -344,14 +349,6 @@ html:has(.bf)::-webkit-scrollbar-thumb {
   gap: 0.7rem;
   text-decoration: none;
   color: var(--bf-ice);
-}
-.bf-nav-wordmark {
-  font-family: var(--bf-font-display);
-  font-stretch: 120%;
-  font-weight: 760;
-  font-size: 0.95rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
 }
 .bf-nav-links {
   display: none;

@@ -1,0 +1,3 @@
+# Rebuilt from bluefire-brand-kit/ (see tools/README.md)
+*.zip
+__pycache__/

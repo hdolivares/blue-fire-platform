@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { ScrollTrigger, useGSAP } from "./gsap";
 import { getLenis, scrollToTarget } from "./lenis-store";
-import { LogoMark } from "./assets";
+import { LogoLockup } from "./assets";
 
 const LINKS = [
   { idx: "01", label: "System", href: "#system" },
@@ -80,8 +80,7 @@ export default function SiteNav() {
       <header ref={navRef} className="bf-nav">
         <div className="bf-wrap bf-nav-inner">
           <Link href="/" className="bf-nav-brand" aria-label="BlueFire — home">
-            <LogoMark style={{ width: 26, height: 26 }} gid="bfMarkNav" />
-            <span className="bf-nav-wordmark">Bluefire</span>
+            <LogoLockup style={{ height: 26, width: "auto" }} gid="bfMarkNav" aria-hidden="true" />
           </Link>
 
           <nav className="bf-nav-links" aria-label="Sections">
@@ -129,7 +128,7 @@ export default function SiteNav() {
           </Link>
         </nav>
         <div className="bf-menu-foot bf-mono-xs">
-          <a className="bf-footer-link" href="mailto:jt@bluefire.love">jt@bluefire.love</a>
+          <a className="bf-footer-link" href="mailto:jt@bluefire.ink">jt@bluefire.ink</a>
           <span>Villahermosa, MX</span>
           <span>The sky is an ocean.</span>
         </div>

@@ -1,0 +1,18 @@
+:root {
+  --bf-void: #04070e;
+  --bf-ink: #0b1b36;
+  --bf-ice: #eaf5ff;
+  --bf-paper: #f4f9ff;
+  --bf-cyan: #56d9ff;
+  --bf-aqua: #19a8e6;
+  --bf-blue: #1467d2;
+  --bf-deep-blue: #0b3f9e;
+  --bf-ember: #ff7847;
+  --bf-amber: #ffb35c;
+  --bf-flame-dark: linear-gradient(180deg, #56d9ff 0%, #19a8e6 55%, #1467d2 100%);
+  --bf-flame-light: linear-gradient(180deg, #19a8e6 0%, #1467d2 55%, #0b3f9e 100%);
+  --bf-heat: linear-gradient(180deg, #ffb35c 0%, #ff7847 100%);
+  --bf-font-display: "Archivo", "Arial Narrow", sans-serif;
+  --bf-font-serif: "Instrument Serif", Georgia, serif;
+  --bf-font-mono: "Geist Mono", Consolas, monospace;
+}

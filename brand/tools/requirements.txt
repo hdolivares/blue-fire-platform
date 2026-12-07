@@ -1,0 +1,6 @@
+fonttools[woff]
+skia-pathops
+uharfbuzz
+resvg-py
+reportlab
+pillow

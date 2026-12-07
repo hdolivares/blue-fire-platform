@@ -1,29 +1,55 @@
 import type { SVGProps } from "react";
+import { HORIZONTAL, MARK_D, MARK_GRADIENT, STACKED } from "./logo-paths";
 
-/* Generated BlueFire brand assets — everything is drawn in code, no bitmaps.
+/* BlueFire brand assets — everything is drawn in code, no bitmaps.
    Shared by the landing (src/components/site) and the app (header, favicon,
-   brand guide). */
+   brand guide). Logo geometry comes from brand/tools (logo-paths.ts). */
 
-/** Droplet with a flame cut out of its core — water made by heat. */
+/* The flame gradient follows the theme through --logo-flame-* (globals.css):
+   Cyan → Aqua → Blue on dark grounds, Aqua → Blue → Deep Blue on light ones. */
+function FlameGradient({ gid }: { gid: string }) {
+  return (
+    <linearGradient id={gid} gradientUnits="userSpaceOnUse" {...MARK_GRADIENT}>
+      <stop offset="0" style={{ stopColor: "var(--logo-flame-top, #56d9ff)" }} />
+      <stop offset="0.55" style={{ stopColor: "var(--logo-flame-mid, #19a8e6)" }} />
+      <stop offset="1" style={{ stopColor: "var(--logo-flame-base, #1467d2)" }} />
+    </linearGradient>
+  );
+}
+
+/** The Blue Flame mark: a blue flame with a drop of water at its core. */
 export function LogoMark({
   gid = "bfMark",
   ...props
 }: SVGProps<SVGSVGElement> & { gid?: string }) {
   return (
-    <svg viewBox="0 0 48 48" fill="none" aria-hidden="true" {...props}>
+    <svg viewBox="0 0 64 64" fill="none" aria-hidden="true" {...props}>
       <defs>
-        <linearGradient id={gid} x1="24" y1="4" x2="24" y2="44" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stopColor="#56d9ff" />
-          <stop offset="0.62" stopColor="#19a8e6" />
-          <stop offset="1" stopColor="#1467d2" />
-        </linearGradient>
+        <FlameGradient gid={gid} />
       </defs>
-      <path
-        fill={`url(#${gid})`}
-        fillRule="evenodd"
-        clipRule="evenodd"
-        d="M24 3.6C24 3.6 9.6 19.7 9.6 30a14.4 14.4 0 1 0 28.8 0C38.4 19.7 24 3.6 24 3.6Zm0 13.6c3.3 3.5 6.4 7.6 6.4 11.6a6.4 6.4 0 1 1-12.8 0c0-2.4 1.2-4.7 2.8-6.7-.3 2 .4 3.6 1.9 4.6-.5-3.2.4-6.5 1.7-9.5Z"
-      />
+      <path fill={`url(#${gid})`} d={MARK_D} />
+    </svg>
+  );
+}
+
+/**
+ * Full logo: flame + outlined wordmark (never retype the name in a font).
+ * Size it by height; the wordmark takes `currentColor` (Ice on dark, Ink on light).
+ */
+export function LogoLockup({
+  gid = "bfLockup",
+  layout = "horizontal",
+  title = "BlueFire",
+  ...props
+}: SVGProps<SVGSVGElement> & { gid?: string; layout?: "horizontal" | "stacked"; title?: string }) {
+  const l = layout === "stacked" ? STACKED : HORIZONTAL;
+  return (
+    <svg viewBox={l.viewBox} fill="none" role="img" aria-label={title} {...props}>
+      <defs>
+        <FlameGradient gid={gid} />
+      </defs>
+      <path fill={`url(#${gid})`} d={MARK_D} />
+      <path fill="currentColor" transform={l.wordTransform} d={l.wordD} />
     </svg>
   );
 }

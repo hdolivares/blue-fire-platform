@@ -246,7 +246,7 @@ export default function Machines() {
             </dl>
 
             <p style={{ marginTop: "2rem" }}>
-              <a className="bf-link" href="mailto:jt@bluefire.love?subject=BlueFire%20sizing">
+              <a className="bf-link" href="mailto:jt@bluefire.ink?subject=BlueFire%20sizing">
                 Talk sizing with an engineer
               </a>
             </p>

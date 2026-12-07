@@ -53,7 +53,7 @@ export default function Hotels() {
             <Magnetic>
               <a
                 className="bf-btn bf-btn--solid"
-                href="mailto:jt@bluefire.love?subject=BlueFire%20for%20our%20property"
+                href="mailto:jt@bluefire.ink?subject=BlueFire%20for%20our%20property"
               >
                 <span>Run the numbers for my property</span>
                 <IconArrowRight className="bf-btn-arrow" />

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { LogoMark } from "./assets";
+import { LogoLockup } from "./assets";
 
 export default function SiteFooter() {
   return (
@@ -7,11 +7,8 @@ export default function SiteFooter() {
       <div className="bf-wrap">
         <div className="bf-footer-grid">
           <div>
-            <div style={{ display: "flex", alignItems: "center", gap: "0.7rem" }}>
-              <LogoMark style={{ width: 30, height: 30 }} gid="bfMarkFoot" />
-              <span className="bf-nav-wordmark" style={{ fontSize: "1.05rem" }}>
-                Bluefire
-              </span>
+            <div style={{ display: "flex", alignItems: "center", color: "var(--bf-ice)" }}>
+              <LogoLockup style={{ height: 30, width: "auto" }} gid="bfMarkFoot" />
             </div>
             <p className="bf-footer-tagline">
               Atmospheric water systems that pour drinking water out of a
@@ -42,7 +39,7 @@ export default function SiteFooter() {
             <h4>Contact</h4>
             <ul>
               <li>
-                <a className="bf-footer-link" href="mailto:jt@bluefire.love">jt@bluefire.love</a>
+                <a className="bf-footer-link" href="mailto:jt@bluefire.ink">jt@bluefire.ink</a>
               </li>
               <li>
                 <a className="bf-footer-link" href="mailto:lgg@seas-sa.com">lgg@seas-sa.com</a>
@@ -53,14 +50,14 @@ export default function SiteFooter() {
         </div>
 
         <div className="bf-footer-meta bf-mono-xs">
-          <span>&copy; 2026 Blue Fire. All rights reserved.</span>
+          <span>&copy; 2026 BlueFire. All rights reserved.</span>
           <a className="bf-footer-link bf-mono-xs" href="#top">Back to top</a>
           <span>The sky is an ocean.</span>
         </div>
       </div>
 
       <div className="bf-footer-mark" aria-hidden="true">
-        Bluefire
+        BlueFire
       </div>
     </footer>
   );

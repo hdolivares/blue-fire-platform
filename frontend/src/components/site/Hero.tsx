@@ -195,7 +195,7 @@ export default function Hero() {
               <Magnetic>
                 <a
                   className="bf-btn bf-btn--solid"
-                  href="mailto:jt@bluefire.love?subject=BlueFire%20demo"
+                  href="mailto:jt@bluefire.ink?subject=BlueFire%20demo"
                 >
                   <span>Book a demo</span>
                   <IconArrowRight className="bf-btn-arrow" />

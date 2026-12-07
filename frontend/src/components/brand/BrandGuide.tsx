@@ -14,7 +14,7 @@ import { Skeleton, SkeletonText } from '@/components/ui/Skeleton';
 import { StatCard } from '@/components/StatCard';
 import { StyledInput } from '@/components/StyledInput';
 import { BrandSpinner } from '@/components/BrandSpinner';
-import { LogoMark, IconDrop, IconSnow, IconFlame } from '@/components/brand/assets';
+import { LogoMark, LogoLockup, IconDrop, IconSnow, IconFlame } from '@/components/brand/assets';
 import { cssVar, tint, baseLineOptions, valueAxis } from '@/lib/chart-theme';
 
 /* ---- section scaffold ---- */
@@ -175,24 +175,19 @@ export function BrandGuide() {
         {/* 01 identity */}
         <Section index="01" label="Identity" title="The mark">
           <div className="grid gap-4 sm:grid-cols-3">
-            <div className="rounded-xl border border-border p-8 flex items-center justify-center bg-[#04070e]">
+            <div className="logo-on-dark rounded-xl border border-border p-8 flex items-center justify-center bg-[#04070e]">
               <LogoMark gid="bfg1" className="h-20 w-20" />
             </div>
-            <div className="rounded-xl border border-border p-8 flex items-center justify-center bg-[#eaf5ff]">
+            <div className="logo-on-light rounded-xl border border-border p-8 flex items-center justify-center bg-[#f4f9ff]">
               <LogoMark gid="bfg2" className="h-20 w-20" />
             </div>
             <div className="rounded-xl border border-border p-8 flex flex-col items-center justify-center gap-3 bg-surface">
-              <LogoMark gid="bfg3" className="h-10 w-10" />
-              <span
-                className="font-display uppercase tracking-[0.18em] text-text-primary"
-                style={{ fontStretch: '118%', fontWeight: 760 }}
-              >
-                BlueFire
-              </span>
+              <LogoLockup gid="bfg3" className="h-9 w-auto text-text-primary" />
             </div>
           </div>
           <p className="mono-label mt-4 normal-case !tracking-[0.06em] text-text-muted">
-            Droplet with a flame at its core. Clearspace = half the mark&apos;s width. Minimum 20px.
+            Blue flame with a drop of water at its core. Clear space = X (40% of the flame&apos;s height).
+            Minimum 16 px for the mark, 96 px wide for the horizontal logo.
           </p>
         </Section>
 

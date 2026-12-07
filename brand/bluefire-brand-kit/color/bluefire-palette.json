@@ -1,0 +1,262 @@
+[
+  {
+    "key": "void",
+    "name": "Void",
+    "hex": "#04070E",
+    "rgb": [
+      4,
+      7,
+      14
+    ],
+    "role": "Primary dark ground",
+    "cmyk_fogra39": [
+      91,
+      79,
+      62,
+      98
+    ],
+    "cmyk_gracol": [
+      88,
+      79,
+      74,
+      98
+    ],
+    "pantone_nearest": "Black 6 C",
+    "contrast_on_void": 1.0,
+    "contrast_on_paper": 19.04
+  },
+  {
+    "key": "ink",
+    "name": "Ink",
+    "hex": "#0B1B36",
+    "rgb": [
+      11,
+      27,
+      54
+    ],
+    "role": "Panels on dark; text on light",
+    "cmyk_fogra39": [
+      98,
+      82,
+      50,
+      83
+    ],
+    "cmyk_gracol": [
+      99,
+      87,
+      55,
+      78
+    ],
+    "pantone_nearest": "289 C",
+    "contrast_on_void": 1.18,
+    "contrast_on_paper": 16.21
+  },
+  {
+    "key": "ice",
+    "name": "Ice",
+    "hex": "#EAF5FF",
+    "rgb": [
+      234,
+      245,
+      255
+    ],
+    "role": "Text and wordmark on dark",
+    "cmyk_fogra39": [
+      9,
+      2,
+      0,
+      0
+    ],
+    "cmyk_gracol": [
+      8,
+      2,
+      0,
+      0
+    ],
+    "pantone_nearest": "656 C",
+    "contrast_on_void": 18.24,
+    "contrast_on_paper": 1.04
+  },
+  {
+    "key": "paper",
+    "name": "Paper",
+    "hex": "#F4F9FF",
+    "rgb": [
+      244,
+      249,
+      255
+    ],
+    "role": "Light ground",
+    "cmyk_fogra39": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "cmyk_gracol": [
+      4,
+      2,
+      0,
+      0
+    ],
+    "pantone_nearest": null,
+    "contrast_on_void": 19.04,
+    "contrast_on_paper": 1.0
+  },
+  {
+    "key": "cyan",
+    "name": "Cyan",
+    "hex": "#56D9FF",
+    "rgb": [
+      86,
+      217,
+      255
+    ],
+    "role": "Highlight, top of the flame (dark grounds only)",
+    "cmyk_fogra39": [
+      56,
+      0,
+      3,
+      0
+    ],
+    "cmyk_gracol": [
+      55,
+      0,
+      2,
+      0
+    ],
+    "pantone_nearest": "2985 C",
+    "contrast_on_void": 12.25,
+    "contrast_on_paper": 1.55
+  },
+  {
+    "key": "aqua",
+    "name": "Aqua",
+    "hex": "#19A8E6",
+    "rgb": [
+      25,
+      168,
+      230
+    ],
+    "role": "Mid flame; links and data on dark",
+    "cmyk_fogra39": [
+      73,
+      16,
+      0,
+      0
+    ],
+    "cmyk_gracol": [
+      73,
+      15,
+      0,
+      0
+    ],
+    "pantone_nearest": "299 C",
+    "contrast_on_void": 7.47,
+    "contrast_on_paper": 2.55
+  },
+  {
+    "key": "blue",
+    "name": "Blue",
+    "hex": "#1467D2",
+    "rgb": [
+      20,
+      103,
+      210
+    ],
+    "role": "Brand blue; one-colour logo; accent on light",
+    "cmyk_fogra39": [
+      87,
+      60,
+      0,
+      0
+    ],
+    "cmyk_gracol": [
+      86,
+      60,
+      0,
+      0
+    ],
+    "pantone_nearest": "285 C",
+    "contrast_on_void": 3.74,
+    "contrast_on_paper": 5.09
+  },
+  {
+    "key": "deep-blue",
+    "name": "Deep Blue",
+    "hex": "#0B3F9E",
+    "rgb": [
+      11,
+      63,
+      158
+    ],
+    "role": "Base of the flame on light grounds",
+    "cmyk_fogra39": [
+      100,
+      82,
+      6,
+      1
+    ],
+    "cmyk_gracol": [
+      100,
+      84,
+      2,
+      0
+    ],
+    "pantone_nearest": "2728 C",
+    "contrast_on_void": 2.13,
+    "contrast_on_paper": 8.94
+  },
+  {
+    "key": "ember",
+    "name": "Ember",
+    "hex": "#FF7847",
+    "rgb": [
+      255,
+      120,
+      71
+    ],
+    "role": "Heat accent, used sparingly",
+    "cmyk_fogra39": [
+      0,
+      65,
+      74,
+      0
+    ],
+    "cmyk_gracol": [
+      0,
+      66,
+      74,
+      0
+    ],
+    "pantone_nearest": "1575 C",
+    "contrast_on_void": 7.71,
+    "contrast_on_paper": 2.47
+  },
+  {
+    "key": "amber",
+    "name": "Amber",
+    "hex": "#FFB35C",
+    "rgb": [
+      255,
+      179,
+      92
+    ],
+    "role": "Warm highlight paired with Ember",
+    "cmyk_fogra39": [
+      0,
+      38,
+      71,
+      0
+    ],
+    "cmyk_gracol": [
+      0,
+      36,
+      70,
+      0
+    ],
+    "pantone_nearest": "1365 C",
+    "contrast_on_void": 11.38,
+    "contrast_on_paper": 1.67
+  }
+]

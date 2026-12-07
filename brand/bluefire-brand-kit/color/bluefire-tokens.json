@@ -1,0 +1,131 @@
+{
+  "bluefire": {
+    "color": {
+      "void": {
+        "$type": "color",
+        "$value": "#04070e",
+        "$description": "Primary dark ground"
+      },
+      "ink": {
+        "$type": "color",
+        "$value": "#0b1b36",
+        "$description": "Panels on dark; text on light"
+      },
+      "ice": {
+        "$type": "color",
+        "$value": "#eaf5ff",
+        "$description": "Text and wordmark on dark"
+      },
+      "paper": {
+        "$type": "color",
+        "$value": "#f4f9ff",
+        "$description": "Light ground"
+      },
+      "cyan": {
+        "$type": "color",
+        "$value": "#56d9ff",
+        "$description": "Highlight, top of the flame (dark grounds only)"
+      },
+      "aqua": {
+        "$type": "color",
+        "$value": "#19a8e6",
+        "$description": "Mid flame; links and data on dark"
+      },
+      "blue": {
+        "$type": "color",
+        "$value": "#1467d2",
+        "$description": "Brand blue; one-colour logo; accent on light"
+      },
+      "deep-blue": {
+        "$type": "color",
+        "$value": "#0b3f9e",
+        "$description": "Base of the flame on light grounds"
+      },
+      "ember": {
+        "$type": "color",
+        "$value": "#ff7847",
+        "$description": "Heat accent, used sparingly"
+      },
+      "amber": {
+        "$type": "color",
+        "$value": "#ffb35c",
+        "$description": "Warm highlight paired with Ember"
+      }
+    },
+    "gradient": {
+      "flame-on-dark": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#56d9ff",
+            "position": 0
+          },
+          {
+            "color": "#19a8e6",
+            "position": 0.55
+          },
+          {
+            "color": "#1467d2",
+            "position": 1
+          }
+        ]
+      },
+      "flame-on-light": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#19a8e6",
+            "position": 0
+          },
+          {
+            "color": "#1467d2",
+            "position": 0.55
+          },
+          {
+            "color": "#0b3f9e",
+            "position": 1
+          }
+        ]
+      },
+      "heat": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#ffb35c",
+            "position": 0
+          },
+          {
+            "color": "#ff7847",
+            "position": 1
+          }
+        ]
+      }
+    },
+    "font": {
+      "display": {
+        "$type": "fontFamily",
+        "$value": [
+          "Archivo",
+          "Arial Narrow",
+          "sans-serif"
+        ]
+      },
+      "serif": {
+        "$type": "fontFamily",
+        "$value": [
+          "Instrument Serif",
+          "Georgia",
+          "serif"
+        ]
+      },
+      "mono": {
+        "$type": "fontFamily",
+        "$value": [
+          "Geist Mono",
+          "Consolas",
+          "monospace"
+        ]
+      }
+    }
+  }
+}

@@ -16,7 +16,7 @@ export default function FinalCta() {
           <Magnetic>
             <a
               className="bf-btn bf-btn--solid"
-              href="mailto:jt@bluefire.love?subject=BlueFire%20demo"
+              href="mailto:jt@bluefire.ink?subject=BlueFire%20demo"
             >
               <span>Book a demo</span>
               <IconArrowRight className="bf-btn-arrow" />
@@ -27,7 +27,7 @@ export default function FinalCta() {
           </Link>
         </div>
         <p className="bf-mono-xs" style={{ color: "var(--bf-dim)" }}>
-          jt@bluefire.love&ensp;·&ensp;Villahermosa, MX
+          jt@bluefire.ink&ensp;·&ensp;Villahermosa, MX
         </p>
       </div>
     </section>
