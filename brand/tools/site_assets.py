@@ -2,7 +2,7 @@
 
     python site_assets.py
       -> frontend/src/components/brand/logo-paths.ts   (mark + lockup paths)
-      -> frontend/src/app/icon.svg, icon.png, apple-icon.png, favicon.ico, opengraph-image.png
+      -> frontend/src/app/icon1.svg, icon.png, apple-icon.png, favicon.ico, opengraph-image.png
 """
 import os
 import shutil
@@ -54,7 +54,7 @@ export const STACKED = {{
     open(os.path.join(FE, "src", "components", "brand", "logo-paths.ts"), "w", encoding="utf-8", newline="\n").write(ts)
     app = os.path.join(FE, "src", "app")
     icons = os.path.join(KIT, "icons")
-    shutil.copy(os.path.join(icons, "favicon.svg"), os.path.join(app, "icon.svg"))
+    shutil.copy(os.path.join(icons, "favicon.svg"), os.path.join(app, "icon1.svg"))  # numbered: Next emits one link per icon name
     import kit   # transparent mark, like the SVG favicon (the kit's icon-512 is a dark tile for app installs)
     kit.png(kit.icon_square(ground=False, scale=0.94, size=512, ramp=kit.ICON_RAMP, gid="ic"), os.path.join(app, "icon.png"), width=512)
     shutil.copy(os.path.join(icons, "apple-touch-icon.png"), os.path.join(app, "apple-icon.png"))

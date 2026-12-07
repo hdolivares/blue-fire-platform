@@ -9,6 +9,8 @@ import { Toaster } from "react-hot-toast";
 import ClientLoadingOverlay from "@/components/ClientLoadingOverlay";
 
 export const metadata: Metadata = {
+  // Absolute base for share-image and icon URLs (og:image must not point at localhost).
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://bluefire.ink"),
   title: "BlueFire — Pure water, out of thin air",
   description:
     "BlueFire condenses drinking water from air and returns the energy as cooling and hot water — one machine, three utilities. Fund and operate on-chain.",
